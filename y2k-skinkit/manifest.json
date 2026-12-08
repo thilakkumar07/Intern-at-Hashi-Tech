@@ -1,0 +1,14 @@
+{
+  "id": "y2k",
+  "name": "Y2K",
+  "version": "1.0.0",
+  "files": [
+    "index.html",
+    "README.md",
+    "AGENT.md",
+    "manifest.json",
+    "css/y2k.css",
+    "js/y2k.js",
+    "assets/favicon.svg"
+  ]
+}
