@@ -179,3 +179,68 @@ html[data-sk-mode="dark"] .nav{background:linear-gradient(180deg,#19294b,#111b35
 
 /* Keep small featured-plan text readable on the light-mode blue panel. */
 html:not([data-sk-mode="dark"]) .plan.featured{background:#0069df}
+
+/* Updated feature */
+/* AQUAPOP - glossy navigation hover */
+.nav-links a {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  padding: 0.55rem 0.9rem;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  color: var(--muted);
+  transition:
+    color 0.25s ease,
+    background 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease,
+    transform 0.25s ease;
+}
+
+/* Glossy bubble effect */
+.nav-links a:hover {
+  color: var(--accent);
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.95),
+    var(--soft)
+  );
+  border-color: var(--line);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.95),
+    0 4px 12px rgba(0, 119, 255, 0.18);
+  transform: translateY(-2px);
+}
+
+/* Keyboard accessibility */
+.nav-links a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+/* Dark-mode hover */
+html[data-sk-mode="dark"] .nav-links a:hover {
+  color: var(--ink);
+  background: linear-gradient(
+    180deg,
+    var(--surface2),
+    var(--surface)
+  );
+  border-color: var(--line);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.08),
+    0 4px 14px rgba(0, 0, 0, 0.2);
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .nav-links a {
+    transition: none;
+  }
+
+  .nav-links a:hover {
+    transform: none;
+  }
+}
+
