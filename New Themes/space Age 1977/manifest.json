@@ -1,0 +1,17 @@
+{
+  "id": "space-age-1977",
+  "name": "Space Age 1977",
+  "mood": "Retro-futuristic optimism · Mustard · Terracotta · Chocolate brown",
+  "version": "1.0.0",
+  "defaultMode": "dark",
+  "files": [
+    "sample.html",
+    "README.md",
+    "AGENT.md",
+    "manifest.json",
+    "css/space-age-1977.css",
+    "js/space-age-1977.js",
+    "assets/favicon.svg",
+    "assets/brand-mark.svg"
+  ]
+}

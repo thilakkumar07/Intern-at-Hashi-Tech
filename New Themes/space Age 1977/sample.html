@@ -1,0 +1,744 @@
+<!doctype html>
+<html lang="en" data-sk-mode="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VOYAGER 1977 — Space Age 1977 · SkinKit Theme</title>
+  <meta name="description" content="Space Age 1977 — Retro-futuristic optimism in mustard, terracotta, and chocolate brown. Rounded geometric typography, vintage space graphics, orbiting circles, and SkinKit Universal Component Contract 1.0.">
+  <link rel="stylesheet" href="css/space-age-1977.css">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <!-- ========== SPACE AGE 1977 — COMPLETE SHOWCASE & REFERENCE (sample.html) ==========
+       Self-contained SkinKit theme built on Universal Component Contract 1.0.
+       Link css/space-age-1977.css and js/space-age-1977.js in your own index.html. -->
+  <nav class="nav" aria-label="Space Age 1977 primary navigation">
+    <div class="nav-inner">
+      <a class="brand" href="#hero" aria-label="Space Age 1977 Home">
+        <span class="brand-mark" aria-hidden="true">
+          <img src="assets/brand-mark.svg" alt="" width="24" height="24">
+        </span>
+        <span>
+          <span class="brand-name">VOYAGER</span>
+          <small>Space Age · 1977</small>
+        </span>
+      </a>
+
+      <div class="nav-links">
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#trajectory">Voyager Path</a>
+        <a class="nav-link" href="#gallery">Gallery</a>
+        <a class="nav-link" href="#components">Components</a>
+        <a class="nav-link" href="#pricing">Plans</a>
+        <a class="nav-link" href="#faq">FAQ</a>
+      </div>
+
+      <button class="nav-hamburger" type="button" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-actions">
+        <button class="btn btn-ghost btn-sm" type="button" data-sk-mode-toggle aria-pressed="false">Use light mode</button>
+        <a class="btn btn-primary btn-sm" href="#dispatch">Mission Log</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- 1. Hero: Cosmic Crescent, Orbiting Circles & Voyager Probe -->
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="hero-badge reveal"><span class="badge-dot" aria-hidden="true"></span> Grand Tour Mission · JPL 1977</p>
+        <h1 class="hero-title reveal" id="hero-title">VOYAGER</h1>
+        <p class="hero-sub reveal">Space project to explore distant planets. Retro-futuristic optimism crafted in rounded geometric typography, orbiting circles, warm mustard, terracotta, and deep chocolate brown.</p>
+        <div class="hero-cta reveal">
+          <a class="btn btn-primary" href="#about">Read more</a>
+          <a class="btn btn-ghost" href="#trajectory">Trace Voyager path</a>
+        </div>
+        <div class="hero-meta reveal">
+          <div><span class="hero-stat">1977</span> Launched from LC-41</div>
+          <div><span class="hero-stat">2</span> Interstellar probes</div>
+          <div><span class="hero-stat">47+ yrs</span> Still transmitting</div>
+        </div>
+        <p class="hero-caption reveal">Launched in 1977 · Trajectory outward bound</p>
+      </div>
+
+      <div class="hero-art reveal" aria-hidden="true">
+        <span class="art-orbit orbit-one"></span>
+        <span class="art-orbit orbit-two"></span>
+        <svg class="art-probe" viewBox="0 0 320 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <line x1="26" y1="274" x2="294" y2="38" stroke="#e6a235" stroke-opacity="0.38" stroke-width="1.5" stroke-dasharray="5 5"/>
+          <line x1="56" y1="42" x2="262" y2="256" stroke="#c14421" stroke-opacity="0.48" stroke-width="1.5"/>
+          <line x1="168" y1="158" x2="282" y2="48" stroke="#f6ead4" stroke-width="2.2" stroke-linecap="round"/>
+          <circle cx="282" cy="48" r="5" fill="#e6a235"/>
+          <line x1="150" y1="170" x2="74" y2="278" stroke="#cbb69c" stroke-width="1.8" stroke-linecap="round"/>
+          <line x1="158" y1="176" x2="218" y2="268" stroke="#cbb69c" stroke-width="1.8" stroke-linecap="round"/>
+          <line x1="148" y1="166" x2="88" y2="212" stroke="#e6a235" stroke-width="5" stroke-linecap="round"/>
+          <rect x="74" y="204" width="22" height="10" rx="4" transform="rotate(-38 74 204)" fill="#c14421" stroke="#f6ead4" stroke-width="1.5"/>
+          <rect x="136" y="144" width="38" height="34" rx="8" transform="rotate(-35 136 144)" fill="#3d180b" stroke="#e6a235" stroke-width="2.2"/>
+          <circle cx="158" cy="156" r="8" fill="#e6a235" stroke="#140b07" stroke-width="1.5"/>
+          <ellipse cx="128" cy="126" rx="46" ry="22" transform="rotate(-38 128 126)" fill="#f6ead4" stroke="#e6a235" stroke-width="3"/>
+          <ellipse cx="125" cy="123" rx="34" ry="14" transform="rotate(-38 125 123)" fill="none" stroke="#c14421" stroke-width="1.5"/>
+          <line x1="128" y1="126" x2="104" y2="96" stroke="#3d180b" stroke-width="2.5" stroke-linecap="round"/>
+          <circle cx="104" cy="96" r="4.5" fill="#c14421"/>
+        </svg>
+        <span class="art-stamp">Grand Tour<br>1977 — ∞</span>
+      </div>
+    </section>
+
+    <!-- 2. Stats Strip -->
+    <section class="stats" aria-label="Mission telemetry in numbers">
+      <div class="stats-grid">
+        <div class="stat reveal">
+          <span class="stat-value" data-count="1977">1977</span>
+          <span class="stat-label">Launch Year</span>
+        </div>
+        <div class="stat reveal">
+          <span class="stat-value" data-count="4">4</span>
+          <span class="stat-label">Giant Worlds Explored</span>
+        </div>
+        <div class="stat reveal">
+          <span class="stat-value" data-count="166" data-suffix="+">166+</span>
+          <span class="stat-label">Astronomical Units</span>
+        </div>
+        <div class="stat reveal">
+          <span class="stat-value" data-count="115">115</span>
+          <span class="stat-label">Golden Record Plates</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Full-Bleed Terracotta About Split & Arch Frames -->
+    <section class="section band-terracotta" id="about" aria-labelledby="about-heading">
+      <div class="split">
+        <div class="split-body reveal">
+          <span class="eyebrow">Mission Chronicle</span>
+          <h2 class="split-title display-offset" id="about-heading">ABOUT</h2>
+          <p class="split-text">
+            On August 20, 1977, Voyager 2 was launched. Two weeks later, Voyager 1 joined it. They radically changed our understanding of the outer part of the solar system. Even after four decades, much of our knowledge of the giant planets is still based on the data collected by this pair of travelers.
+          </p>
+          <p class="split-text">
+            Designed for personal sites, creative agencies, and lifestyle products, Space Age 1977 pairs rounded geometric proportions with warm terracotta color blocks and layered offset typography.
+          </p>
+          <div class="split-actions">
+            <a class="arrow-link" href="#gallery">Read more</a>
+          </div>
+        </div>
+
+        <div class="arch-gallery reveal" aria-label="Archival 1977 launch and cleanroom illustrations">
+          <figure class="arch-frame arch-frame--corner">
+            <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Archival diagram of engineer calibrating Voyager dish in 1977">
+              <defs>
+                <linearGradient id="bw1" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#e5d7c3"/>
+                  <stop offset="100%" stop-color="#8b7765"/>
+                </linearGradient>
+              </defs>
+              <rect width="400" height="300" fill="#17100c"/>
+              <circle cx="290" cy="145" r="76" fill="url(#bw1)" opacity="0.9"/>
+              <circle cx="290" cy="145" r="52" fill="#2e241f"/>
+              <circle cx="290" cy="145" r="14" fill="#d9cbb8"/>
+              <rect x="178" y="34" width="66" height="122" rx="12" fill="#4f4239" stroke="#cfc0ad" stroke-width="2"/>
+              <rect x="192" y="52" width="38" height="44" rx="4" fill="#1f1713"/>
+              <circle cx="112" cy="176" r="24" fill="#d9cbb8"/>
+              <path d="M68 292 C68 228 156 228 156 292 Z" fill="#efe4d3"/>
+              <path d="M142 232 L236 188" stroke="#efe4d3" stroke-width="14" stroke-linecap="round"/>
+              <text x="20" y="280" fill="#cbb69c" font-family="monospace" font-size="11" letter-spacing="2">JPL ARCHIVE · 1977</text>
+            </svg>
+          </figure>
+
+          <figure class="arch-frame arch-frame--tall">
+            <svg viewBox="0 0 320 440" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Archival diagram of Titan IIIE Centaur payload fairing">
+              <rect width="320" height="440" fill="#211813"/>
+              <g stroke="#5a493f" stroke-width="2">
+                <line x1="45" y1="20" x2="45" y2="420"/>
+                <line x1="275" y1="20" x2="275" y2="420"/>
+                <line x1="45" y1="90" x2="275" y2="90"/>
+                <line x1="45" y1="180" x2="275" y2="180"/>
+                <line x1="45" y1="270" x2="275" y2="270"/>
+                <line x1="45" y1="360" x2="275" y2="360"/>
+              </g>
+              <path d="M112 180 L132 70 Q160 32 188 70 L208 180 Z" fill="#ece0cf"/>
+              <rect x="112" y="180" width="96" height="58" fill="#c7b59e"/>
+              <rect x="134" y="238" width="52" height="128" fill="#8b7968"/>
+              <ellipse cx="160" cy="252" rx="48" ry="12" fill="#f2e6d5"/>
+              <rect x="92" y="366" width="136" height="52" fill="#3a2d26"/>
+              <text x="160" y="400" text-anchor="middle" fill="#e6a235" font-family="monospace" font-size="11" letter-spacing="2">TITAN IIIE / CENTAUR</text>
+            </svg>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Interactive Voyager Path & Trajectory Waypoints -->
+    <section class="section" id="trajectory" aria-labelledby="path-heading">
+      <div class="wrap-5xl">
+        <div class="section-head reveal">
+          <span class="section-tag">Planetary Grand Tour</span>
+          <h2 class="section-title display-offset" id="path-heading">VOYAGER PATH</h2>
+          <p class="section-sub">Select any planetary encounter node along the 1977–1989 Grand Tour arc to inspect live mission telemetry and orbital notes.</p>
+        </div>
+
+        <div class="trajectory-board reveal">
+          <svg class="trajectory-svg" viewBox="0 0 640 340" fill="none" xmlns="http://www.w3.org/2000/svg" role="group" aria-label="Interactive Voyager Grand Tour trajectory">
+            <circle class="orbit-ring" cx="95" cy="180" r="78" stroke-dasharray="4 5"/>
+            <circle class="orbit-ring" cx="95" cy="180" r="165" stroke-dasharray="4 5"/>
+            <circle class="orbit-ring" cx="95" cy="180" r="265"/>
+            <circle class="orbit-ring" cx="95" cy="180" r="380" stroke-dasharray="6 6"/>
+            <circle class="orbit-ring" cx="95" cy="180" r="495"/>
+
+            <path class="orbit-arc" d="M95 180 C165 110, 225 98, 265 142 C305 186, 338 232, 388 188 C438 144, 462 96, 512 118 C545 132, 575 162, 608 182"
+                  stroke-width="2.5" stroke-dasharray="7 5" stroke-linecap="round"/>
+
+            <circle cx="48" cy="180" r="24" fill="#e6a235"/>
+            <circle cx="48" cy="180" r="34" stroke="#e6a235" stroke-opacity="0.4" stroke-width="2"/>
+
+            <g class="waypoint-btn is-active" data-planet="earth" tabindex="0" role="button" aria-pressed="true" aria-label="Earth launch 1977">
+              <circle cx="115" cy="162" r="14" fill="#c14421" stroke="#f6ead4" stroke-width="2"/>
+              <text class="wp-label" x="115" y="196" text-anchor="middle">EARTH '77</text>
+            </g>
+
+            <g class="waypoint-btn" data-planet="jupiter" tabindex="0" role="button" aria-pressed="false" aria-label="Jupiter encounter 1979">
+              <circle cx="242" cy="126" r="22" fill="#e6a235" stroke="#3d180b" stroke-width="3"/>
+              <path d="M222 126 H262" stroke="#c14421" stroke-width="3"/>
+              <text class="wp-label" x="242" y="168" text-anchor="middle">JUPITER '79</text>
+            </g>
+
+            <g class="waypoint-btn" data-planet="saturn" tabindex="0" role="button" aria-pressed="false" aria-label="Saturn encounter 1980">
+              <ellipse cx="358" cy="202" rx="32" ry="10" transform="rotate(-18 358 202)" stroke="#e6a235" stroke-width="2.5"/>
+              <circle cx="358" cy="202" r="16" fill="#c14421"/>
+              <text class="wp-label" x="358" y="240" text-anchor="middle">SATURN '80</text>
+            </g>
+
+            <g class="waypoint-btn" data-planet="uranus" tabindex="0" role="button" aria-pressed="false" aria-label="Uranus encounter 1986">
+              <circle cx="468" cy="116" r="14" fill="#d89b4b" stroke="#3d180b" stroke-width="2"/>
+              <ellipse cx="468" cy="116" rx="6" ry="22" stroke="#c14421" stroke-width="1.5"/>
+              <text class="wp-label" x="468" y="152" text-anchor="middle">URANUS '86</text>
+            </g>
+
+            <g class="waypoint-btn" data-planet="neptune" tabindex="0" role="button" aria-pressed="false" aria-label="Neptune encounter 1989">
+              <circle cx="536" cy="138" r="14" fill="#962f13" stroke="#e6a235" stroke-width="2.5"/>
+              <text class="wp-label" x="536" y="174" text-anchor="middle">NEPTUNE '89</text>
+            </g>
+
+            <g class="waypoint-btn" data-planet="interstellar" tabindex="0" role="button" aria-pressed="false" aria-label="Interstellar space">
+              <circle cx="602" cy="182" r="12" fill="#1d100a" stroke="#e6a235" stroke-width="2" stroke-dasharray="3 2"/>
+              <circle cx="602" cy="182" r="4" fill="#f4be5e"/>
+              <text class="wp-label wp-label--accent" x="582" y="214" text-anchor="middle">HELIOPAUSE</text>
+            </g>
+          </svg>
+
+          <div class="telemetry-readout" data-trajectory-readout aria-live="polite">
+            <span class="eyebrow" data-wp-code>LAUNCH · AUG–SEP 1977</span>
+            <h3 data-wp-title>Cape Canaveral · LC-41</h3>
+            <p class="muted" data-wp-desc>Voyager 2 lifted off August 20, 1977, followed by Voyager 1 on September 5 aboard Titan IIIE / Centaur rockets.</p>
+            <div class="telemetry-pills" data-wp-pills>
+              <span class="badge badge-accent">5.2 AU to Jupiter</span>
+              <span class="badge badge-accent">Titan IIIE</span>
+              <span class="badge badge-accent">722 kg Probe</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Visual Plates Card Grid -->
+    <section class="section" id="gallery" aria-labelledby="gallery-heading">
+      <div class="wrap-5xl">
+        <div class="section-head reveal">
+          <span class="section-tag">Visual Plates</span>
+          <h2 class="section-title" id="gallery-heading">Three plates from the outer rim</h2>
+          <p class="section-sub">Warm retro-futuristic geometry meets clean SkinKit cards—built for portfolios, creative studios, and product launches.</p>
+        </div>
+
+        <div class="card-grid">
+          <article class="card reveal">
+            <div class="card-media media-one">
+              <svg viewBox="0 0 260 160" width="220" height="140" aria-hidden="true">
+                <circle cx="130" cy="84" r="52" fill="#c14421"/>
+                <path d="M84 74 Q130 92 176 74" stroke="#e6a235" stroke-width="6" fill="none" stroke-linecap="round"/>
+                <circle cx="192" cy="42" r="10" fill="#f4be5e"/>
+              </svg>
+              <span class="card-chip">Plate 01 · Jupiter</span>
+            </div>
+            <div class="card-body">
+              <span class="card-eyebrow">March 1979</span>
+              <h3 class="card-title">Volcanic plumes on Io</h3>
+              <p class="card-desc">Eight active eruptions captured against Jupiter's amber limb, proving tidal heating reshapes worlds beyond Earth.</p>
+              <div class="card-actions">
+                <a class="arrow-link" href="#dossier">Inspect plate</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-media media-two">
+              <svg viewBox="0 0 260 160" width="220" height="140" aria-hidden="true">
+                <ellipse cx="130" cy="82" rx="88" ry="26" transform="rotate(-16 130 82)" stroke="#e6a235" stroke-width="5" fill="none"/>
+                <circle cx="130" cy="82" r="34" fill="#c14421"/>
+                <ellipse cx="130" cy="82" rx="68" ry="18" transform="rotate(-16 130 82)" stroke="#f6ead4" stroke-width="2" fill="none" stroke-dasharray="4 4"/>
+              </svg>
+              <span class="card-chip">Plate 02 · Saturn</span>
+            </div>
+            <div class="card-body">
+              <span class="card-eyebrow">November 1980</span>
+              <h3 class="card-title">Braided F-ring geometry</h3>
+              <p class="card-desc">Shepherd moons sculpting thousands of concentric ringlets like grooves pressed into a copper phonograph disc.</p>
+              <div class="card-actions">
+                <a class="arrow-link" href="#dossier">Inspect plate</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-media media-three">
+              <svg viewBox="0 0 260 160" width="220" height="140" aria-hidden="true">
+                <circle cx="130" cy="80" r="54" fill="#e6a235" stroke="#3d180b" stroke-width="4"/>
+                <circle cx="130" cy="80" r="38" fill="none" stroke="#3d180b" stroke-width="1.5" stroke-dasharray="4 3"/>
+                <circle cx="130" cy="80" r="12" fill="#3d180b"/>
+                <line x1="130" y1="26" x2="130" y2="134" stroke="#3d180b" stroke-width="1.5"/>
+              </svg>
+              <span class="card-chip">Plate 03 · 1977</span>
+            </div>
+            <div class="card-body">
+              <span class="card-eyebrow">Golden Record</span>
+              <h3 class="card-title">Message in a cosmic bottle</h3>
+              <p class="card-desc">A 12-inch gold-plated copper disc carrying 55 spoken greetings, Bach, Chuck Berry, and pulsar coordinates.</p>
+              <div class="card-actions">
+                <a class="arrow-link" href="#dossier">Inspect plate</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Flipped Split Feature (Light/Dark Mode Preview) -->
+    <section class="section" aria-labelledby="split-flip-heading">
+      <div class="split flip reveal">
+        <div class="split-media">
+          <svg viewBox="0 0 480 360" width="100%" height="100%" aria-hidden="true">
+            <circle cx="240" cy="180" r="124" fill="none" stroke="#e6a235" stroke-opacity="0.35" stroke-dasharray="6 6" stroke-width="2"/>
+            <circle cx="240" cy="180" r="82" fill="#c14421"/>
+            <circle cx="268" cy="152" r="34" fill="#e6a235"/>
+            <circle cx="332" cy="96" r="12" fill="#f6ead4"/>
+          </svg>
+          <span class="media-label">Dual Palette · Dark &amp; Cream Print</span>
+        </div>
+        <div class="split-body">
+          <span class="eyebrow">Period Print &amp; Deep Void</span>
+          <h2 class="split-title" id="split-flip-heading">Switch between cosmic night and 1977 cream paper</h2>
+          <p class="split-text">Swap palettes instantly using <code>data-sk-mode="light"</code> or <code>data-sk-mode="dark"</code> on the root element, or let visitors toggle with zero layout shift.</p>
+          <div class="split-actions">
+            <button class="btn btn-mustard" type="button" data-sk-mode-toggle aria-pressed="false">Use light mode</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Tabs + Listings -->
+    <section class="section" id="dossier" aria-labelledby="dossier-heading">
+      <div class="wrap-5xl">
+        <div class="section-head reveal">
+          <span class="section-tag">Technical Dossier</span>
+          <h2 class="section-title" id="dossier-heading">Instruments, records &amp; tokens</h2>
+        </div>
+
+        <div class="tabs reveal">
+          <div class="tab-list" role="tablist" aria-label="Mission dossier sections">
+            <button class="tab" id="tab-payload" role="tab" aria-selected="true" aria-controls="panel-payload">Science Payload</button>
+            <button class="tab" id="tab-record" role="tab" aria-selected="false" aria-controls="panel-record">Golden Record</button>
+            <button class="tab" id="tab-palette" role="tab" aria-selected="false" aria-controls="panel-palette">Theme System</button>
+          </div>
+          <div class="tab-panels">
+            <div class="tab-panel is-active" id="panel-payload" role="tabpanel" aria-labelledby="tab-payload">
+              <div class="listing">
+                <div class="listing-row">
+                  <span class="listing-thumb" aria-hidden="true"></span>
+                  <div class="listing-body">
+                    <strong class="listing-title">Imaging Science Subsystem (ISS)</strong>
+                    <span class="listing-sub">Wide- and narrow-angle slow-scan vidicon cameras with 8-position filter wheel</span>
+                  </div>
+                  <span class="listing-mark">1500 mm</span>
+                </div>
+                <div class="listing-row">
+                  <span class="listing-thumb" aria-hidden="true"></span>
+                  <div class="listing-body">
+                    <strong class="listing-title">Radioisotope Thermoelectric Generators</strong>
+                    <span class="listing-sub">Three Plutonium-238 MHW-RTG units powering deep-space telemetry past 166 AU</span>
+                  </div>
+                  <span class="listing-mark">470 W</span>
+                </div>
+                <div class="listing-row">
+                  <span class="listing-thumb" aria-hidden="true"></span>
+                  <div class="listing-body">
+                    <strong class="listing-title">Plasma Wave Subsystem (PWS)</strong>
+                    <span class="listing-sub">10-meter V-dipole antennas recording interstellar electron density ripples</span>
+                  </div>
+                  <span class="listing-mark">ACTIVE</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="tab-panel" id="panel-record" role="tabpanel" aria-labelledby="tab-record" hidden>
+              <div class="listing">
+                <div class="listing-row">
+                  <span class="listing-thumb" aria-hidden="true"></span>
+                  <div class="listing-body">
+                    <strong class="listing-title">Johnny B. Goode — Chuck Berry</strong>
+                    <span class="listing-sub">1958 Chess Records pressing · selected by Carl Sagan's committee</span>
+                  </div>
+                  <span class="listing-mark">TRACK 25</span>
+                </div>
+                <div class="listing-row">
+                  <span class="listing-thumb" aria-hidden="true"></span>
+                  <div class="listing-body">
+                    <strong class="listing-title">Brandenburg Concerto No. 2 in F Major</strong>
+                    <span class="listing-sub">J.S. Bach · Munich Bach Orchestra, Karl Richter</span>
+                  </div>
+                  <span class="listing-mark">TRACK 01</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="tab-panel" id="panel-palette" role="tabpanel" aria-labelledby="tab-palette" hidden>
+              <div class="listing">
+                <div class="listing-row">
+                  <span class="listing-thumb" aria-hidden="true"></span>
+                  <div class="listing-body">
+                    <strong class="listing-title">Mustard · #e6a235</strong>
+                    <span class="listing-sub">Solar accents, layered offset headings, telemetry highlights</span>
+                  </div>
+                  <span class="listing-mark">PRIMARY</span>
+                </div>
+                <div class="listing-row">
+                  <span class="listing-thumb" aria-hidden="true"></span>
+                  <div class="listing-body">
+                    <strong class="listing-title">Terracotta · #c14421</strong>
+                    <span class="listing-sub">Editorial color bands, primary buttons, hero display type</span>
+                  </div>
+                  <span class="listing-mark">BAND</span>
+                </div>
+                <div class="listing-row">
+                  <span class="listing-thumb" aria-hidden="true"></span>
+                  <div class="listing-body">
+                    <strong class="listing-title">Chocolate Brown · #140b07 / #3d180b</strong>
+                    <span class="listing-sub">Deep cosmic canvas, card surfaces, offset headline shadows</span>
+                  </div>
+                  <span class="listing-mark">SURFACE</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Universal Contract Components: Alerts, Badges, Steps, Logos -->
+    <section class="section" id="components" aria-labelledby="components-heading">
+      <div class="wrap-5xl">
+        <div class="section-head reveal">
+          <span class="section-tag">Universal Contract 1.0</span>
+          <h2 class="section-title" id="components-heading">Alerts, badges &amp; workflow steps</h2>
+          <p class="section-sub">Every SkinKit standard component—ready to copy into your own static pages without touching a single class name.</p>
+          <div style="display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem;">
+            <span class="badge badge-soft">Personal Sites</span>
+            <span class="badge badge-accent">Creative Agencies</span>
+            <span class="badge badge-accent">Lifestyle Products</span>
+          </div>
+        </div>
+
+        <div class="alert alert-info reveal">
+          <span class="alert-icon" aria-hidden="true">i</span>
+          <div>
+            <strong class="alert-title">Info · Telemetry Window Open</strong>
+            <span class="alert-text">Goldstone 70-meter dish is locked onto carrier frequency 8415 MHz.</span>
+          </div>
+        </div>
+        <div class="alert alert-success reveal">
+          <span class="alert-icon" aria-hidden="true">✓</span>
+          <div>
+            <strong class="alert-title">Success · Course Correction Verified</strong>
+            <span class="alert-text">Gravity-assist trajectory aligns within 0.02 degrees of Saturn's ring plane.</span>
+          </div>
+        </div>
+        <div class="alert alert-warning reveal">
+          <span class="alert-icon" aria-hidden="true">!</span>
+          <div>
+            <strong class="alert-title">Warning · Solar Conjunction Ahead</strong>
+            <span class="alert-text">Expect 14 days of reduced downlink bandwidth as Earth passes behind the Sun.</span>
+          </div>
+        </div>
+        <div class="alert alert-error reveal">
+          <span class="alert-icon" aria-hidden="true">×</span>
+          <div>
+            <strong class="alert-title">Error · Tape Buffer Overflow</strong>
+            <span class="alert-text">Digital tape recorder reached capacity; flush frames to primary ground receiver.</span>
+          </div>
+        </div>
+
+        <div class="logos reveal" style="margin:4rem auto;">
+          <p class="logos-label">Tracking stations &amp; design partners</p>
+          <div class="logos-row">
+            <span class="logo-item">Pasadena Lab</span>
+            <span class="logo-item">Goldstone Array</span>
+            <span class="logo-item">Madrid Complex</span>
+            <span class="logo-item">Canberra Dish</span>
+            <span class="logo-item">Studio Seventy-Seven</span>
+          </div>
+        </div>
+
+        <div class="steps-grid reveal">
+          <div class="step">
+            <span class="step-num">01</span>
+            <h3 class="step-title">Unpack files</h3>
+            <p class="step-text">Merge <code>css/</code>, <code>js/</code>, and <code>assets/</code> into your site root.</p>
+          </div>
+          <div class="step">
+            <span class="step-num">02</span>
+            <h3 class="step-title">Link stylesheet</h3>
+            <p class="step-text">Add <code>css/space-age-1977.css</code> inside your document head.</p>
+          </div>
+          <div class="step">
+            <span class="step-num">03</span>
+            <h3 class="step-title">Use contract</h3>
+            <p class="step-text">Build with portable SkinKit classes for cards, forms, and tabs.</p>
+          </div>
+          <div class="step">
+            <span class="step-num">04</span>
+            <h3 class="step-title">Ship static</h3>
+            <p class="step-text">Deploy immediately to Cloudflare Pages, GitHub Pages, or Netlify.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Pricing Grid -->
+    <section class="section" id="pricing" aria-labelledby="pricing-heading">
+      <div class="wrap-5xl">
+        <div class="section-head reveal">
+          <span class="section-tag">Mission Tiers</span>
+          <h2 class="section-title" id="pricing-heading">Simple three-tier layout</h2>
+        </div>
+
+        <div class="pricing-grid reveal">
+          <article class="plan">
+            <span class="badge badge-soft">Orbiter</span>
+            <h3 class="plan-name">Personal Site</h3>
+            <p class="plan-desc">Clean static portfolio with dark and light mode support.</p>
+            <p class="plan-price">$0 <span class="plan-period">/ forever</span></p>
+            <ul class="plan-features">
+              <li>Full CSS design system</li>
+              <li>Responsive mobile drawer</li>
+              <li>Vector brand assets</li>
+            </ul>
+            <div class="plan-cta"><a class="btn btn-ghost w-full" href="#dispatch">Select Orbiter</a></div>
+          </article>
+
+          <article class="plan featured">
+            <span class="badge badge-accent">Recommended · Grand Tour</span>
+            <h3 class="plan-name">Creative Studio</h3>
+            <p class="plan-desc">Everything needed for agency showcases and lifestyle launches.</p>
+            <p class="plan-price">$29 <span class="plan-period">/ license</span></p>
+            <ul class="plan-features">
+              <li>All SkinKit Contract 1.0 blocks</li>
+              <li>Interactive trajectory &amp; tabs</li>
+              <li>LLM AGENT.md pairing guide</li>
+            </ul>
+            <div class="plan-cta"><a class="btn btn-primary w-full" href="#dispatch">Select Grand Tour</a></div>
+          </article>
+
+          <article class="plan">
+            <span class="badge badge-soft">Deep Space</span>
+            <h3 class="plan-name">Multi-Brand</h3>
+            <p class="plan-desc">Deploy across unlimited client properties and static hosts.</p>
+            <p class="plan-price">$77 <span class="plan-period">/ studio</span></p>
+            <ul class="plan-features">
+              <li>Unlimited client domains</li>
+              <li>Custom SVG space plates</li>
+              <li>Zero-dependency runtime</li>
+            </ul>
+            <div class="plan-cta"><a class="btn btn-ghost w-full" href="#dispatch">Select Deep Space</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. Timeline -->
+    <section class="section" id="timeline" aria-labelledby="timeline-heading">
+      <div class="wrap-5xl">
+        <div class="section-head reveal">
+          <span class="section-tag">Chronology</span>
+          <h2 class="section-title" id="timeline-heading">Flight milestones</h2>
+        </div>
+
+        <div class="timeline reveal">
+          <div class="timeline-item">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-body">
+              <p class="timeline-date">Aug 20, 1977</p>
+              <h3 class="timeline-title">Voyager 2 lifts off</h3>
+              <p class="timeline-text">First off the pad on a slower trajectory engineered to reach all four outer gas and ice giants.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-body">
+              <p class="timeline-date">Sep 05, 1977</p>
+              <h3 class="timeline-title">Voyager 1 follows on a fast arc</h3>
+              <p class="timeline-text">Overtook Voyager 2 in the asteroid belt to arrive at Jupiter and Saturn ahead of schedule.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-body">
+              <p class="timeline-date">Feb 14, 1990</p>
+              <h3 class="timeline-title">Pale Blue Dot portrait</h3>
+              <p class="timeline-text">Voyager 1 turned its cameras homeward from 6 billion kilometers to capture Earth in a single pixel.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span class="marquee-item">Voyager 1977</span>
+        <span class="marquee-item">Retro-Futuristic Optimism</span>
+        <span class="marquee-item">Mustard · Terracotta · Chocolate</span>
+        <span class="marquee-item">Orbiting Circles</span>
+        <span class="marquee-item">Grand Tour</span>
+        <span class="marquee-item">Voyager 1977</span>
+        <span class="marquee-item">Retro-Futuristic Optimism</span>
+        <span class="marquee-item">Mustard · Terracotta · Chocolate</span>
+        <span class="marquee-item">Orbiting Circles</span>
+        <span class="marquee-item">Grand Tour</span>
+      </div>
+    </div>
+
+    <!-- 11. Testimonial + Telemetry Dispatch Form -->
+    <section class="section" id="dispatch" aria-labelledby="dispatch-heading">
+      <div class="wrap-5xl">
+        <div class="section-head reveal">
+          <span class="section-tag">Ground Station</span>
+          <h2 class="section-title" id="dispatch-heading">Subscribe to the deep space log</h2>
+        </div>
+
+        <div class="tool-grid">
+          <article class="testimonial reveal">
+            <svg class="ts-quote" viewBox="0 0 24 24" width="32" height="32" aria-hidden="true">
+              <path fill="currentColor" d="M9.983 3v7.391c0 5.704-3.723 9.591-9.983 10.955V3h9.983zM14.988 3v14.391c0 4.422 2.955 7.655 7.155 8.7l.446-2.223c-3.819-1.39-6.25-5.106-6.25-9.268V3h2.649z"/>
+            </svg>
+            <div class="ts-body">
+              <p class="ts-text">“Somewhere out beyond the heliopause, a 1977 computer with 69 kilobytes of memory still whispers back in warm amber telemetry. Space Age 1977 captures that exact blend of human optimism and bold analog geometry.”</p>
+              <div class="ts-author">
+                <div class="avatar" aria-hidden="true">CV</div>
+                <div>
+                  <div class="ts-name">Dr. Clara Vance</div>
+                  <div class="ts-role">Deep Space Network Archivist · Madrid Complex</div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <form class="contact-card reveal" novalidate>
+            <span class="eyebrow">Telemetry Dispatch</span>
+            <h3>Receive quarterly orbital notes</h3>
+            <div class="field">
+              <label class="field-label" for="sa-name">Callsign or Name</label>
+              <input class="input" id="sa-name" type="text" placeholder="e.g. Pioneer Seven" required>
+            </div>
+            <div class="field">
+              <label class="field-label" for="sa-email">Dispatch Email</label>
+              <input class="input" id="sa-email" type="email" placeholder="you@observatory.org" autocomplete="email" required>
+            </div>
+            <div class="field">
+              <label class="field-label" for="sa-band">Frequency Band</label>
+              <select class="select" id="sa-band">
+                <option>X-Band · High-Gain Telemetry</option>
+                <option>S-Band · Archival Plates</option>
+                <option>Golden Record · Audio Transcripts</option>
+              </select>
+            </div>
+            <button class="btn btn-primary" type="submit">Transmit Request</button>
+            <p class="form-note" role="status">Demo form — layout preview only.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. FAQ Accordion -->
+    <section class="section" id="faq" aria-labelledby="faq-heading">
+      <div class="wrap-5xl">
+        <div class="section-head reveal">
+          <span class="section-tag">Questions</span>
+          <h2 class="section-title" id="faq-heading">Frequently asked</h2>
+        </div>
+
+        <div class="faq reveal">
+          <details class="faq-item" open>
+            <summary class="faq-q">Does this theme require a build tool or framework?<span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-a"><p>No. Space Age 1977 runs as plain static HTML, CSS, and optional progressive-enhancement JavaScript—ready for Cloudflare Pages, GitHub Pages, or Netlify.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-q">Why does the theme package ship sample.html instead of overwriting index.html?<span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-a"><p>Extracting the package into your project root preserves your own <code>index.html</code> while giving you a complete, copy-ready SkinKit reference page in <code>sample.html</code>.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary class="faq-q">How do I default my site to warm cream light mode?<span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-a"><p>Set <code>data-sk-mode="light"</code> on the root <code>&lt;html&gt;</code> element, or let visitors switch and persist preferences with any <code>data-sk-mode-toggle</code> button.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom CTA Pill -->
+    <section class="pill cta">
+      <div class="cta-inner reveal">
+        <div class="cta-text">
+          <h2 class="cta-title">Ready for static liftoff.</h2>
+          <p class="cta-sub">Link <code>css/space-age-1977.css</code> and <code>js/space-age-1977.js</code> into your own <code>index.html</code>, and copy any block directly from <code>sample.html</code>.</p>
+        </div>
+        <a class="btn btn-mustard btn-lg" href="#hero">Back to Top ↑</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer site-footer">
+    <div class="sk-foot-grid">
+      <div>
+        <div class="sk-foot-brand">Space Age 1977</div>
+        <div class="sk-foot-sub">Retro-futuristic optimism in mustard, terracotta, and chocolate brown. Built on the SkinKit universal HTML contract.</div>
+      </div>
+      <div class="sk-foot-cols">
+        <div class="foot-col">
+          <div class="foot-col-title">Sections</div>
+          <a class="foot-link" href="#about">About</a>
+          <a class="foot-link" href="#trajectory">Voyager Path</a>
+          <a class="foot-link" href="#gallery">Gallery</a>
+          <a class="foot-link" href="#components">Components</a>
+        </div>
+        <div class="foot-col">
+          <div class="foot-col-title">Package</div>
+          <a class="foot-link" href="README.md">README.md</a>
+          <a class="foot-link" href="AGENT.md">AGENT.md</a>
+          <a class="foot-link" href="manifest.json">manifest.json</a>
+        </div>
+      </div>
+    </div>
+    <div class="sk-foot-base">
+      <div>© 1977–2026 Space Age 1977 · SkinKit Universal Component Contract 1.0</div>
+      <div class="foot-links-small">
+        <a href="#pricing">Plans</a>
+        <span aria-hidden="true">·</span>
+        <a href="#faq">FAQ</a>
+        <span aria-hidden="true">·</span>
+        <a href="#hero">Back to orbit ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/space-age-1977.js" defer></script>
+</body>
+</html>
