@@ -514,7 +514,6 @@ body .hero-mood{right:8%;top:25%;bottom:auto;transform:rotate(-14deg)}
 body .mood-card{border-radius:0;border:2px solid var(--eb-accent);background:var(--eb-surface);box-shadow:10px 10px 0 rgba(255,138,61,.2)}
 body .showcase-grid{grid-template-columns:1fr 1fr}
 body .card,body .testimonial,body .gallery-item,body .lib-panel{border-radius:0;border-width:2px}
-body .card:first-child{transform:translateY(1.5rem)}
 body .section-head{text-align:left;margin-left:0}
 body .section-sub{margin-left:0}
 @media(max-width:760px){
@@ -527,7 +526,6 @@ body .section-sub{margin-left:0}
   body .hero-title{font-size:clamp(2.75rem,14vw,5rem)}
   body .hero-mood{position:relative;right:auto;top:auto;transform:rotate(-7deg);margin:2rem auto 0}
   body .showcase-grid{grid-template-columns:1fr}
-  body .card:first-child{transform:none}
 }
 html[data-sk-mode="light"] body .hero,
 html[data-sk-mode="light"] body .showcase,
@@ -836,12 +834,20 @@ html[data-sk-mode="light"] body .lib-tab[aria-selected="true"],html[data-sk-mode
 
 /* layout archetype */
 @media(min-width:0px){
-.hero-art img,.hero-art svg{max-width:100%;height:auto}
+body .hero-art img,body .hero-art svg{max-width:100%;height:auto}
 
-.hero{min-height:0 !important;padding-block:clamp(3rem,10vh,6rem)}
-.card-grid,.showcase-grid{grid-template-columns:1fr !important;gap:1.5rem}
-.card{display:flex;align-items:center;gap:1.5rem}
-.card-media{width:220px;flex:none;aspect-ratio:4/3;min-height:0}
-@media(max-width:720px){.card{flex-direction:column;align-items:stretch}.card-media{width:100%}}
+body .hero{min-height:0;padding-block:clamp(3rem,10vh,6rem)}
+body .card-grid,body .showcase-grid{grid-template-columns:minmax(0,1fr);gap:1.5rem}
+body .card{display:flex;flex-direction:row;align-items:center;gap:1.5rem}
+body .card-grid .card{flex-direction:row;align-items:stretch;gap:0;padding:0}
+body .card-body{flex:1;min-width:0}
+body .card-grid .card .card-body{display:flex;flex-direction:column;justify-content:center;padding:1.2rem 1.4rem}
+body .card-media{width:min(220px,38%);flex:none;aspect-ratio:4/3;min-height:0}
+@media(max-width:720px){
+  body .card{flex-direction:column;align-items:stretch}
+  body .card-grid .card{flex-direction:column;align-items:stretch;gap:0}
+  body .card-media{width:100%}
+  body .card-grid .card .card-body{padding:1.2rem 1.2rem 1.4rem}
+}
 
 }
