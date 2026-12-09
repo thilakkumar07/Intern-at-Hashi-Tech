@@ -837,6 +837,7 @@ html[data-sk-mode="light"] body .lib-tab[aria-selected="true"],html[data-sk-mode
 body .hero-art img,body .hero-art svg{max-width:100%;height:auto}
 
 body .hero{min-height:0;padding-block:clamp(3rem,10vh,6rem)}
+@media(min-width:761px){body .hero{padding-bottom:12rem}}
 body .card-grid,body .showcase-grid{grid-template-columns:minmax(0,1fr);gap:1.5rem}
 body .card{display:flex;flex-direction:row;align-items:center;gap:1.5rem}
 body .card-grid .card{flex-direction:row;align-items:stretch;gap:0;padding:0}
