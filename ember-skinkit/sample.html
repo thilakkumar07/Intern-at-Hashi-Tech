@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ember — Slowburn Roastery · a SkinKit theme</title>
+  <meta name="description" content="Ember — a premium charcoal-and-amber theme by SkinKit by Hashi, shown here as Slowburn: a small coffee roastery that fires three mornings a week.">
+  <meta property="og:site_name" content="SkinKit by Hashi">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- No root skinKit.css here. Theme self-contained. -->
+  <link rel="stylesheet" href="css/ember.css">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <!-- ========== EMBER DEMO — "Slowburn" roastery ========== -->
+  <nav class="nav" aria-label="Slowburn navigation">
+    <div class="nav-inner">
+    <a class="brand" href="sample.html" aria-label="Slowburn Roastery">
+      <span class="brand-name">Slowburn</span>
+      <span class="brand-tag">ROASTERY NO. 2</span>
+    </a>
+    <div class="nav-links">
+      <a class="nav-link" href="#coffees">The beans</a>
+      <a class="nav-link" href="#method">Roast protocol</a>
+      
+      
+      
+      <a class="nav-link" href="https://skinkit.hashi.ccwu.cc/docs/">Theme Guide</a>
+    </div>
+    <button class="nav-hamburger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <div class="nav-actions">
+      <button class="btn btn-ghost btn-sm" type="button" data-theme-mode-toggle aria-pressed="false">Use light mode</button>
+      <a class="btn btn-primary btn-sm" href="#cta">Get the Ember theme</a>
+    </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="hero-glow glow-2" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="hero-badge reveal"><span class="badge-dot" aria-hidden="true"></span> Roasting Tue · Wed · Fri, 6 a.m. sharp</div>
+        <h1 class="hero-title reveal">Heat, patience,<span class="hero-title-ital"> and one dark roast.</span></h1>
+        <p class="hero-sub reveal">Slowburn is a two-drum roaster in an old forge. We buy small lots, roast them the day they ask to be roasted, and rest them exactly as long as they like. No blends you can't see into.</p>
+        <div class="hero-cta reveal">
+          <a class="btn btn-primary" href="#coffees">Meet the beans</a>
+          <a class="btn btn-ghost" href="#p-log">Read this week's log</a>
+        </div>
+        <div class="hero-meta reveal" aria-hidden="true">
+          <div><span class="hero-stat">3</span> mornings a week</div>
+          <div><span class="hero-stat">18</span> minutes in the drum</div>
+          <div><span class="hero-stat">1</span> dark roast, done right</div>
+        </div>
+      </div>
+      <div class="hero-mood reveal" aria-hidden="true">
+        <div class="mood-card mood-1">
+          <span class="mood-chip">first crack</span>
+          <span class="mood-chip">drum heat</span>
+          <span class="mood-chip">rested 48h</span>
+        </div>
+        <div class="mood-card mood-2">
+          <span class="mood-chip">small lots</span>
+          <span class="mood-chip">no white coffee</span>
+          <span class="mood-chip">forge day</span>
+        </div>
+      </div>
+    </section>
+    <section class="showcase" id="friends">
+      <div class="showcase-inner">
+        <div class="section-head reveal"><span class="section-tag">Word of mouth</span><h2 class="section-title">What people say at the counter</h2></div>
+        <div class="showcase-grid">
+          <article class="testimonial reveal">
+            <svg class="ts-quote" viewBox="0 0 24 24" aria-hidden="true" width="28" height="28"><path fill="currentColor" d="M9.983 3v7.391c0 5.704-3.723 9.591-9.983 10.955V3h9.983zM14.988 3v14.391c0 4.422 2.955 7.655 7.155 8.7l.446-2.223c-3.819-1.39-6.25-5.106-6.25-9.268V3h2.649z"/></svg>
+            <div class="ts-body">
+              <p class="ts-text">"No. 2 Dark is the first coffee my father and I agreed on in forty years. That is either very good roasting or a miracle. We shop here for both."</p>
+              <div class="ts-author">
+                <div class="ts-avatar" aria-hidden="true"></div>
+                <div>
+                  <div class="ts-name">Pilar Mendes</div>
+                  <div class="ts-role">Thursday regular</div>
+                </div>
+              </div>
+            </div>
+          </article>
+          <div class="contact-card reveal" id="cta">
+            <span class="eyebrow">The counter</span>
+            <h3>Ask the drum a question</h3>
+            <form class="demo-form" novalidate>
+              <div class="field">
+                <label class="field-label" for="bean-email">Email</label>
+                <input class="input" id="bean-email" type="email" placeholder="you@slowmorning.coffee" autocomplete="email">
+              </div>
+              <div class="field">
+                <label class="field-label" for="bean-sub">Subscribing to</label>
+                <select class="select" id="bean-sub">
+                  <option>Solo Cup</option>
+                  <option>Two-Bag</option>
+                  <option>Forge Trade</option>
+                </select>
+              </div>
+              <div class="card-actions"><button class="btn btn-primary" type="submit">Count me in</button></div>
+              <p class="form-note" role="status">Demo form — layout preview only.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="coffees">
+      <div class="wrap-5xl">
+        <div class="section-head reveal">
+          <span class="section-tag">The fire</span>
+          <h2 class="section-title">What is in the drum</h2>
+        </div>
+        <div class="tabs reveal">
+          <div class="tab-list" role="tablist" aria-label="Roastery sections">
+            <button class="tab" id="t-origins" role="tab" aria-selected="true" aria-controls="p-origins">Origins</button>
+            <button class="tab" id="t-log" role="tab" aria-selected="false" aria-controls="p-log">Roast log</button>
+            <button class="tab" id="t-brew" role="tab" aria-selected="false" aria-controls="p-brew">Brew bar</button>
+          </div>
+          <div class="tab-panels">
+            <div class="tab-panel" id="p-origins" role="tabpanel" aria-labelledby="t-origins">
+              <div class="card-grid">
+                <article class="card">
+                  <div class="card-media"><div class="card-media-fill card-media-1" aria-hidden="true"></div><span class="card-chip">lot 118</span></div>
+                  <div class="card-body">
+                    <span class="card-eyebrow">Guji, Ethiopia</span>
+                    <h3 class="card-title">Ember Blue</h3>
+                    <p class="card-desc">Washed lot, roasted medium-light. Cool stone fruit, bergamot after taste when rested a full week.</p>
+                  </div>
+                </article>
+                <article class="card">
+                  <div class="card-media"><div class="card-media-fill card-media-2" aria-hidden="true"></div><span class="card-chip">lot 072</span></div>
+                  <div class="card-body">
+                    <span class="card-eyebrow">La Concepción, Guatemala</span>
+                    <h3 class="card-title">Forge Caramel</h3>
+                    <p class="card-desc">Honey-processed, taken just past first crack. Dried apricot, brown butter, a quiet pipe of smoke.</p>
+                  </div>
+                </article>
+                <article class="card">
+                  <div class="card-media"><div class="card-media-fill card-media-3" aria-hidden="true"></div><span class="card-chip">house dark</span></div>
+                  <div class="card-body">
+                    <span class="card-eyebrow">Slowburn signature</span>
+                    <h3 class="card-title">No. 2 Dark</h3>
+                    <p class="card-desc">The reason the theme you are reading exists. Cocoa nibs, pipe fire, and a finish that stays through winter.</p>
+                  </div>
+                </article>
+              </div>
+            </div>
+            <div class="tab-panel" id="p-log" tabindex="-1" role="tabpanel" aria-labelledby="t-log" hidden>
+              <div class="timeline">
+                <div class="timeline-item">
+                  <span class="timeline-dot" aria-hidden="true"></span>
+                  <div class="timeline-body">
+                    <p class="timeline-date">Friday 06:00</p>
+                    <h3 class="timeline-title">Batch 962 · Forge Caramel</h3>
+                    <p class="timeline-text">10.4 kg · first crack at 9:10, dropped at 11:18. Drum a touch eager this morning; rested the charge for 90 extra seconds.</p>
+                  </div>
+                </div>
+                <div class="timeline-item">
+                  <span class="timeline-dot" aria-hidden="true"></span>
+                  <div class="timeline-body">
+                    <p class="timeline-date">Wednesday 06:00</p>
+                    <h3 class="timeline-title">Batch 959 · Ember Blue</h3>
+                    <p class="timeline-text">6.2 kg · development 19% — the softest of the month. Turmeric test passed; Indonesian press-pot test passed twice.</p>
+                  </div>
+                </div>
+                <div class="timeline-item">
+                  <span class="timeline-dot" aria-hidden="true"></span>
+                  <div class="timeline-body">
+                    <p class="timeline-date">Tuesday 06:00</p>
+                    <h3 class="timeline-title">Batch 957 · No. 2 Dark</h3>
+                    <p class="timeline-text">8.8 kg · 19°C ambient, drum fired stoutly. Sent to shop before the bakery opened, like a rumor with a good smell.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="tab-panel" id="p-brew" role="tabpanel" aria-labelledby="t-brew" hidden>
+              <div class="listing">
+                <div class="listing-row"><span class="listing-body"><strong class="listing-title">Chemex, mornings</strong><small class="listing-sub">28g Ember Blue · 450g at 94°C · patience of a long lunch</small></span></div>
+                <div class="listing-row"><span class="listing-body"><strong class="listing-title">Espresso, any hour</strong><small class="listing-sub">No. 2 Dark · 19g in, 38g out, 27 seconds, no arguing</small></span></div>
+                <div class="listing-row"><span class="listing-body"><strong class="listing-title">Cold brew, Sundays</strong><small class="listing-sub">Forge Caramel · 1:9 overnight · not available hot, do not try</small></span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="pill cta">
+      <div class="cta-inner reveal">
+        <div class="cta-echo" aria-hidden="true"></div>
+        <div class="cta-text">
+          <h2 class="cta-title">The fire is banked. Take the glow with you.</h2>
+          <p class="cta-sub">Ember is free: charcoal surfaces, amber firelight, and the patience of Number 2 Dark.</p>
+        </div>
+        <a class="btn btn-primary" href="#">Get the Ember theme</a>
+      </div>
+    </section>
+    <section class="section" id="method">
+      <div class="wrap-5xl">
+        <div class="section-head reveal">
+          <span class="section-tag">Roasting Protocol</span>
+          <h2 class="section-title">From green density to the final crack</h2>
+          <p class="section-sub">Every Tuesday, Wednesday, and Friday morning, twelve-kilogram charges pass through our restored cast-iron drum with exacting thermodynamic control.</p>
+        </div>
+        <div class="steps-grid reveal">
+          <div class="step">
+            <span class="step-num">01</span>
+            <h3 class="step-title">Drum Charge</h3>
+            <p class="step-desc">Drum preheated to precisely 205°C. High-altitude green beans are loaded in small lots, instantly soaking thermal energy.</p>
+          </div>
+          <div class="step">
+            <span class="step-num">02</span>
+            <h3 class="step-title">Maillard Transition</h3>
+            <p class="step-desc">Grassy moisture evaporates as amino acids and reducing sugars react, shifting colors from raw jade to warm toasted almond.</p>
+          </div>
+          <div class="step">
+            <span class="step-num">03</span>
+            <h3 class="step-title">First Crack</h3>
+            <p class="step-desc">Cellular moisture bursts at 196°C. We govern the airflow to maintain an exact 19% development ratio for maximum origin clarity.</p>
+          </div>
+          <div class="step">
+            <span class="step-num">04</span>
+            <h3 class="step-title">Forge Cooling</h3>
+            <p class="step-desc">Discharged onto the cast-iron air-sieve, cooling beans to room temperature in under 90 seconds to lock in bright volatiles.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer site-footer">
+    <div class="sk-foot-grid">
+      <div>
+        <div class="sk-foot-brand">Slowburn</div>
+        <div class="sk-foot-sub">Set in Ember — SkinKit by Hashi.</div>
+      </div>
+      <div class="sk-foot-cols">
+        <div class="foot-col">
+          <div class="foot-col-title">The roastery</div>
+          <a class="foot-link" href="#coffees">The beans</a>
+          <a class="foot-link" href="#method">Roast protocol</a>
+          
+          
+          
+        </div>
+        <div class="foot-col">
+          <div class="foot-col-title">Theme</div>
+          <a href="https://skinkit.hashi.ccwu.cc/catalogue/" class="foot-link">SkinKit library</a>
+          <a href="https://skinkit.hashi.ccwu.cc/docs/" class="foot-link">Theme Guide</a>
+        </div>
+      </div>
+    </div>
+    <div class="sk-foot-base">
+      <div>© SkinKit by Hashi</div>
+      <div class="foot-links-small"><a href="https://skinkit.hashi.ccwu.cc/privacy.html">Privacy</a><span aria-hidden="true">·</span><a href="https://skinkit.hashi.ccwu.cc/terms.html">Terms</a></div>
+    </div>
+  </footer>
+
+  <script src="js/ember.js" defer></script>
+<script>
+document.querySelectorAll('a[href="#p-log"]').forEach(link => link.addEventListener('click', () => {
+  const tab = document.getElementById('t-log');
+  if (tab && tab.getAttribute('aria-selected') !== 'true') tab.click();
+  window.setTimeout(() => document.getElementById('p-log')?.focus(), 0);
+}));
+</script>
+</body>
+</html>

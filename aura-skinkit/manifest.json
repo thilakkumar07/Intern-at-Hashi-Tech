@@ -1,0 +1,15 @@
+{
+  "id": "aura",
+  "name": "Aura",
+  "version": "1.1.0",
+  "files": [
+    "sample.html",
+    "README.md",
+    "AGENT.md",
+    "manifest.json",
+    "css/aura.css",
+    "js/aura.js",
+    "assets/favicon.svg",
+    "assets/brand-mark.svg"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "paperfolk",
+  "name": "Paperfolk",
+  "version": "1.0.0",
+  "files": [
+    "sample.html",
+    "README.md",
+    "AGENT.md",
+    "manifest.json",
+    "css/paperfolk.css",
+    "js/paperfolk.js",
+    "assets/favicon.svg"
+  ]
+}

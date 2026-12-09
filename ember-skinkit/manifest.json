@@ -1,0 +1,15 @@
+{
+  "id": "ember",
+  "name": "Ember",
+  "version": "1.1.0",
+  "files": [
+    "sample.html",
+    "README.md",
+    "AGENT.md",
+    "manifest.json",
+    "css/ember.css",
+    "js/ember.js",
+    "assets/favicon.svg",
+    "assets/brand-mark.svg"
+  ]
+}
