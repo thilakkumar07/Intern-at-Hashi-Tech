@@ -114,6 +114,86 @@
     });
   });
 
+  /* Smooth FAQ accordion: prevents height/width snapping when toggling details. */
+  document.querySelectorAll(".faq-item").forEach((details) => {
+    const summary = details.querySelector(".faq-q");
+    const panel = details.querySelector(".faq-a");
+    if (!summary || !panel || typeof details.animate !== "function") return;
+    let animation = null;
+    let contentAnimation = null;
+    let isClosing = false;
+    let isExpanding = false;
+
+    const finish = (open) => {
+      details.open = open;
+      if (contentAnimation) contentAnimation.cancel();
+      animation = null;
+      contentAnimation = null;
+      isExpanding = false;
+      isClosing = false;
+      details.classList.remove("is-closing");
+      details.style.height = "";
+      details.style.overflow = "";
+    };
+
+    const expand = () => {
+      const startOpacity = isClosing ? getComputedStyle(panel).opacity : "0";
+      isClosing = false;
+      isExpanding = true;
+      details.classList.remove("is-closing");
+      const startHeight = details.offsetHeight + "px";
+      if (animation) animation.cancel();
+      if (contentAnimation) contentAnimation.cancel();
+      details.style.height = "";
+      details.open = true;
+      const endHeight = details.offsetHeight + "px";
+      details.style.height = startHeight;
+      animation = details.animate(
+        { height: [startHeight, endHeight] },
+        { duration: 300, easing: "cubic-bezier(0.22, 1, 0.36, 1)" }
+      );
+      contentAnimation = panel.animate(
+        { opacity: [Number(startOpacity), 1], transform: ["translateY(-4px)", "translateY(0)"] },
+        { duration: 280, easing: "cubic-bezier(0.22, 1, 0.36, 1)" }
+      );
+      animation.onfinish = () => finish(true);
+      animation.oncancel = () => { isExpanding = false; };
+    };
+
+    const collapse = () => {
+      const startOpacity = isExpanding ? getComputedStyle(panel).opacity : "1";
+      isExpanding = false;
+      isClosing = true;
+      details.classList.add("is-closing");
+      const startHeight = details.offsetHeight + "px";
+      if (animation) animation.cancel();
+      if (contentAnimation) contentAnimation.cancel();
+      const endHeight = (summary.offsetHeight + (details.offsetHeight - details.clientHeight)) + "px";
+      details.style.height = startHeight;
+      animation = details.animate(
+        { height: [startHeight, endHeight] },
+        { duration: 260, easing: "cubic-bezier(0.22, 1, 0.36, 1)" }
+      );
+      contentAnimation = panel.animate(
+        { opacity: [Number(startOpacity), 0], transform: ["translateY(0)", "translateY(-4px)"] },
+        { duration: 200, easing: "ease-out", fill: "forwards" }
+      );
+      animation.onfinish = () => finish(false);
+      animation.oncancel = () => { isClosing = false; };
+    };
+
+    summary.addEventListener("click", (event) => {
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      event.preventDefault();
+      details.style.overflow = "hidden";
+      if (isClosing || !details.open) {
+        expand();
+      } else if (isExpanding || details.open) {
+        collapse();
+      }
+    });
+  });
+
   /* One-shot animated counters; final value is the server-rendered text. */
   document.querySelectorAll(".stat-value[data-count]").forEach((el) => {
     const target = Number(el.dataset.count);
