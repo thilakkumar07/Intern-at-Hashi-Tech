@@ -1,4 +1,4 @@
-# Intern at Hashi Tech — SkinKit Theme Collection
+# Intern at Hashi Tech - SkinKit Theme Collection
 
 A modular collection of self-contained, zero-build **SkinKit** frontend themes developed and refined during the Frontend Internship at Hashi Tech. Each theme package is plain HTML5, CSS, and vanilla JavaScript designed to swap visual identities cleanly without changing semantic markup.
 
@@ -38,10 +38,9 @@ Serve any theme directory with a static file server (for example, Python's built
 ```bash
 # Example: preview Paperfolk
 cd paperfolk-skinkit
-python -m http.server 8080
 ```
 
-Then open `http://localhost:8080/sample.html` in your browser.
+Then open `sample.html` in your browser.
 
 ### 2. Use a Theme in Your Site
 
