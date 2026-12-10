@@ -1,0 +1,742 @@
+<!doctype html>
+<html lang="en" data-sk-mode="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Town — Miniature World · SkinKit theme preview</title>
+  <meta name="description" content="Miniature World is a playful 3D-inspired SkinKit theme with miniature landscapes, isometric cityscapes, tiny buildings, and cheerful sky blue, terracotta, grass green, and warm cream colors.">
+  <link rel="stylesheet" href="./css/miniature-world.css">
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- 1. Navigation -->
+  <nav class="nav" aria-label="Miniature World preview navigation">
+    <div class="nav-inner">
+      <a class="brand" href="#hero" aria-label="Miniature World Home">
+        <span class="brand-mark" aria-hidden="true">
+          <img src="./assets/brand-mark.svg" alt="" width="34" height="34">
+        </span>
+        <span>
+          <span class="brand-name">Miniature World</span>
+          <small>Isometric Town</small>
+        </span>
+      </a>
+
+      <div class="nav-links" id="primary-nav-links">
+        <a href="#dioramas">Dioramas</a>
+        <a href="#split-craft">Craft</a>
+        <a href="#directory">Directory</a>
+        <a href="#pricing">Editions</a>
+        <a href="#contact">Post Office</a>
+        <a href="#faq">FAQ</a>
+      </div>
+
+      <button class="nav-hamburger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-nav-links">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-actions">
+        <button class="btn btn-ghost btn-sm" type="button" data-sk-mode-toggle aria-pressed="false">Use dark mode</button>
+        <a class="btn btn-primary btn-sm" href="#contact">Visit Town</a>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main">
+    <!-- 2. Hero + 3. Buttons -->
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="hero-inner">
+        <p class="hero-badge"><span class="badge-dot" aria-hidden="true"></span> Website · Miniature 3D Diorama</p>
+        <h1 class="hero-title" id="hero-title">Town</h1>
+        <p class="hero-sub">A detailed 3D illustration depicting a quaint town with various buildings, trees, and roads—styled in sky blue, terracotta, grass green, and warm cream.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#dioramas">Learn More</a>
+          <a class="btn btn-ghost" href="#directory">Explore Parcels</a>
+        </div>
+      </div>
+
+      <div class="hero-art" aria-hidden="true">
+        <svg class="hero-diorama" viewBox="0 0 560 460" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <g class="hero-cloud" opacity="0.88">
+            <rect x="66" y="42" width="76" height="24" rx="12" fill="#d6ebf7"/>
+            <circle cx="92" cy="42" r="14" fill="#d6ebf7"/>
+            <circle cx="116" cy="39" r="17" fill="#eef7fc"/>
+            <rect x="410" y="64" width="68" height="20" rx="10" fill="#d6ebf7"/>
+            <circle cx="436" cy="64" r="13" fill="#eef7fc"/>
+          </g>
+
+          <polygon points="280,418 518,302 280,192 42,302" fill="#0d1821" opacity="0.22"/>
+          <polygon points="280,172 512,282 280,394 48,282" fill="#6a8a3d"/>
+          <polygon points="280,178 498,282 280,386 62,282" fill="#739543"/>
+          <polygon points="48,282 280,394 280,416 48,304" fill="#536e2e"/>
+          <polygon points="280,394 512,282 512,304 280,416" fill="#425823"/>
+
+          <!-- Isometric Roads & Curbs -->
+          <polygon points="108,248 158,224 398,338 348,362" fill="#9ea397"/>
+          <polygon points="113,248 154,228 392,340 351,360" fill="#4b535b"/>
+          <polygon points="164,338 396,226 436,245 204,357" fill="#9ea397"/>
+          <polygon points="168,337 394,228 431,246 205,355" fill="#4b535b"/>
+          <polygon points="196,292 246,268 294,291 244,315" fill="#4b535b"/>
+          <line x1="138" y1="241" x2="365" y2="348" stroke="#f3efe6" stroke-width="2.5" stroke-dasharray="10 9" stroke-linecap="round"/>
+          <line x1="192" y1="342" x2="404" y2="239" stroke="#f3efe6" stroke-width="2.5" stroke-dasharray="10 9" stroke-linecap="round"/>
+
+          <!-- Sky-Blue Pond -->
+          <polygon points="334,274 374,255 412,273 372,292" fill="#c9beab"/>
+          <polygon points="341,274 374,258 405,273 372,289" fill="#569ec9"/>
+          <polygon points="352,273 374,262 394,272 372,282" fill="#82c0e3" opacity="0.65"/>
+
+          <!-- Back-Left Townhouse -->
+          <g>
+            <polygon points="130,174 176,152 176,204 130,226" fill="#dfbe91"/>
+            <polygon points="88,154 130,174 130,226 88,206" fill="#edd8b4"/>
+            <polygon points="84,154 130,132 178,154 130,176" fill="#cf6a3d"/>
+            <polygon points="96,166 105,170 105,181 96,177" fill="#3a4552"/>
+            <polygon points="112,174 121,178 121,189 112,185" fill="#3a4552"/>
+            <polygon points="96,188 105,192 105,203 96,199" fill="#f2cf84"/>
+            <polygon points="112,196 121,200 121,211 112,207" fill="#3a4552"/>
+            <polygon points="140,174 150,169 150,181 140,186" fill="#3a4552"/>
+            <polygon points="158,165 168,160 168,172 158,177" fill="#3a4552"/>
+          </g>
+
+          <!-- Two-Story Brick & Cream Building -->
+          <g>
+            <polygon points="214,142 260,120 260,186 214,208" fill="#b47a57"/>
+            <polygon points="172,122 214,142 214,208 172,188" fill="#c78f69"/>
+            <polygon points="168,122 214,100 264,122 214,144" fill="#edd8b4"/>
+            <polygon points="175,122 214,104 256,122 214,140" fill="#a86d4d"/>
+            <polygon points="180,136 189,140 189,151 180,147" fill="#f6e0aa"/>
+            <polygon points="196,144 205,148 205,159 196,155" fill="#3b434d"/>
+            <polygon points="180,158 189,162 189,173 180,169" fill="#3b434d"/>
+            <polygon points="196,166 205,170 205,181 196,177" fill="#f6e0aa"/>
+            <polygon points="224,144 234,139 234,151 224,156" fill="#3b434d"/>
+            <polygon points="242,135 252,130 252,142 242,147" fill="#f6e0aa"/>
+          </g>
+
+          <!-- Central Chapel with Steeple -->
+          <g>
+            <polygon points="312,174 362,150 362,202 312,226" fill="#dfbe91"/>
+            <polygon points="274,156 312,174 312,226 274,208" fill="#f2dfc0"/>
+            <polygon points="293,128 345,104 366,149 312,174" fill="#b8532a"/>
+            <polygon points="270,155 293,128 312,174" fill="#cf6a3d"/>
+            <polygon points="292,102 314,92 314,162 292,172" fill="#dfbe91"/>
+            <polygon points="270,92 292,102 292,172 270,162" fill="#f5e6cc"/>
+            <polygon points="292,48 318,92 292,104" fill="#b8532a"/>
+            <polygon points="292,48 266,92 292,104" fill="#cf6a3d"/>
+            <line x1="292" y1="34" x2="292" y2="50" stroke="#cf6a3d" stroke-width="2.5" stroke-linecap="round"/>
+            <line x1="287" y1="40" x2="297" y2="40" stroke="#cf6a3d" stroke-width="2.5" stroke-linecap="round"/>
+            <polygon points="278,192 287,196 287,214 278,210" fill="#704832"/>
+            <polygon points="277,112 285,116 285,129 277,125" fill="#46537a"/>
+            <polygon points="299,116 307,112 307,125 299,129" fill="#2f3a47"/>
+            <polygon points="325,186 333,182 333,195 325,199" fill="#f5d896"/>
+            <polygon points="343,177 351,173 351,186 343,190" fill="#3a4552"/>
+          </g>
+
+          <!-- Right-Side Townhouse -->
+          <g>
+            <polygon points="424,200 468,179 468,218 424,239" fill="#d8be98"/>
+            <polygon points="384,181 424,200 424,239 384,220" fill="#edd8b4"/>
+            <polygon points="380,181 424,160 472,181 424,202" fill="#8b6b53"/>
+            <polygon points="392,193 401,197 401,208 392,204" fill="#3a4552"/>
+            <polygon points="408,201 417,205 417,216 408,212" fill="#f5d896"/>
+          </g>
+
+          <!-- Foreground Cottages -->
+          <g>
+            <polygon points="244,234 282,216 282,256 244,274" fill="#dfbe91"/>
+            <polygon points="204,215 244,234 244,274 204,255" fill="#f2dfc0"/>
+            <polygon points="200,215 244,194 286,215 244,236" fill="#cf6a3d"/>
+            <polygon points="212,229 220,233 220,244 212,240" fill="#3a4552"/>
+            <polygon points="227,236 235,240 235,251 227,247" fill="#f5d896"/>
+            <polygon points="256,240 264,236 264,262 256,266" fill="#704832"/>
+          </g>
+
+          <g>
+            <polygon points="282,306 324,286 324,326 282,346" fill="#d7b68a"/>
+            <polygon points="244,288 282,306 282,346 244,328" fill="#edd8b4"/>
+            <polygon points="240,288 282,266 328,288 282,310" fill="#8c6b53"/>
+            <polygon points="254,303 262,307 262,317 254,313" fill="#f5d896"/>
+            <polygon points="268,310 276,314 276,334 268,330" fill="#6b4530"/>
+          </g>
+
+          <g>
+            <polygon points="376,294 414,276 414,310 376,328" fill="#dfbe91"/>
+            <polygon points="342,278 376,294 376,328 342,312" fill="#f2dfc0"/>
+            <polygon points="338,278 376,258 418,278 376,298" fill="#cf6a3d"/>
+            <polygon points="351,291 360,295 360,305 351,301" fill="#3a4552"/>
+            <polygon points="389,294 398,290 398,302 389,306" fill="#f5d896"/>
+          </g>
+
+          <!-- Layered Miniature Trees -->
+          <g>
+            <rect x="71" y="246" width="5" height="14" fill="#5a4232"/>
+            <circle cx="73.5" cy="233" r="16" fill="#5c7e2f"/>
+            <circle cx="70" cy="228" r="11" fill="#7da64b"/>
+
+            <rect x="115" y="274" width="4" height="12" fill="#5a4232"/>
+            <circle cx="117" cy="264" r="12" fill="#688c36"/>
+            <circle cx="114" cy="260" r="8" fill="#86b050"/>
+
+            <rect x="255" y="136" width="5" height="16" fill="#5a4232"/>
+            <circle cx="257.5" cy="120" r="19" fill="#547629"/>
+            <circle cx="253" cy="114" r="13" fill="#79a145"/>
+
+            <rect x="372" y="148" width="5" height="16" fill="#5a4232"/>
+            <circle cx="374.5" cy="134" r="17" fill="#5c7e2f"/>
+            <circle cx="370" cy="128" r="11" fill="#7da64b"/>
+
+            <circle cx="176" cy="262" r="12" fill="#688c36"/>
+            <circle cx="173" cy="258" r="8" fill="#85ad4f"/>
+
+            <rect x="217" y="294" width="4" height="11" fill="#5a4232"/>
+            <circle cx="219" cy="284" r="12" fill="#5c7e2f"/>
+            <circle cx="216" cy="280" r="8" fill="#7da64b"/>
+
+            <rect x="339" y="328" width="5" height="14" fill="#5a4232"/>
+            <circle cx="341.5" cy="314" r="16" fill="#547629"/>
+            <circle cx="337" cy="309" r="11" fill="#7da64b"/>
+
+            <circle cx="445" cy="266" r="11" fill="#688c36"/>
+            <circle cx="442" cy="262" r="7" fill="#85ad4f"/>
+          </g>
+
+          <!-- Tiny Terracotta Car -->
+          <g class="hero-car">
+            <polygon points="274,316 290,308 302,314 286,322" fill="#d95838"/>
+            <polygon points="274,316 286,322 286,328 274,322" fill="#b44125"/>
+            <polygon points="286,322 302,314 302,320 286,328" fill="#923119"/>
+            <polygon points="280,313 288,309 295,313 287,317" fill="#f3e6d0"/>
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <!-- 4. Metrics & Stats -->
+    <section class="stats" aria-label="Miniature town in numbers">
+      <div class="stats-grid">
+        <div class="stat">
+          <span class="stat-value" data-count="7">7</span>
+          <span class="stat-label">Isometric buildings</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value" data-count="12">12</span>
+          <span class="stat-label">Canopy trees</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value" data-count="2">2</span>
+          <span class="stat-label">Light &amp; twilight modes</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value">0 KB</span>
+          <span class="stat-label">Framework dependencies</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Cards -->
+    <section class="section" id="dioramas">
+      <header class="section-head">
+        <p class="eyebrow">Miniature scenes</p>
+        <h2 class="section-title">Three corners of the island</h2>
+        <p class="section-intro">Warm cream stucco, sun-baked terracotta gables, beveled turf lawns, and sky-blue ponds.</p>
+      </header>
+
+      <div class="card-grid">
+        <article class="card">
+          <div class="card-media media-terracotta">
+            <svg viewBox="0 0 240 150" width="210" height="130" aria-hidden="true">
+              <polygon points="120,104 202,138 120,148 38,138" fill="#6a8a3d"/>
+              <polygon points="120,66 168,86 168,122 120,142" fill="#dfbe91"/>
+              <polygon points="72,86 120,66 120,142 72,122" fill="#f2dfc0"/>
+              <polygon points="120,24 176,82 120,104" fill="#b8532a"/>
+              <polygon points="120,24 64,82 120,104" fill="#cf6a3d"/>
+              <polygon points="86,102 102,108 102,128 86,122" fill="#46537a"/>
+              <polygon points="138,94 156,87 156,104 138,111" fill="#f5d896"/>
+            </svg>
+            <span class="card-chip">Cottages</span>
+          </div>
+          <div class="card-body">
+            <p class="card-eyebrow">Architecture</p>
+            <h3 class="card-title">Warm cream &amp; clay roofs</h3>
+            <p class="card-desc">Isometric stucco walls paired with terracotta gables bring approachable 3D warmth to content cards.</p>
+            <div class="card-actions">
+              <a class="text-link" href="#directory">Inspect parcel</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media media-grass">
+            <svg viewBox="0 0 240 150" width="210" height="130" aria-hidden="true">
+              <polygon points="120,76 206,112 120,144 34,112" fill="#6a8a3d"/>
+              <polygon points="34,112 120,144 120,150 34,118" fill="#4d6829"/>
+              <polygon points="120,144 206,112 206,118 120,150" fill="#3e5520"/>
+              <polygon points="120,90 162,108 120,126 78,108" fill="#569ec9"/>
+              <circle cx="72" cy="84" r="18" fill="#5c7e2f"/>
+              <circle cx="68" cy="79" r="12" fill="#7da64b"/>
+              <circle cx="168" cy="88" r="16" fill="#547629"/>
+              <circle cx="164" cy="83" r="11" fill="#85ad4f"/>
+            </svg>
+            <span class="card-chip">Parks</span>
+          </div>
+          <div class="card-body">
+            <p class="card-eyebrow">Landscapes</p>
+            <h3 class="card-title">Beveled turf &amp; sky ponds</h3>
+            <p class="card-desc">Grass green islands and sky blue pools balance crisp editorial typography with playful depth.</p>
+            <div class="card-actions">
+              <a class="text-link" href="#directory">Inspect parcel</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media media-sky">
+            <svg viewBox="0 0 240 150" width="210" height="130" aria-hidden="true">
+              <polygon points="120,82 208,118 120,148 32,118" fill="#6a8a3d"/>
+              <polygon points="56,108 184,54 208,64 80,118" fill="#4b535b"/>
+              <polygon points="62,74 178,128 156,138 40,84" fill="#4b535b"/>
+              <line x1="72" y1="112" x2="190" y2="62" stroke="#f3efe6" stroke-width="2.5" stroke-dasharray="8 6"/>
+              <polygon points="118,86 138,77 152,84 132,93" fill="#d95838"/>
+              <polygon points="118,86 132,93 132,100 118,93" fill="#a63c22"/>
+            </svg>
+            <span class="card-chip">Streets</span>
+          </div>
+          <div class="card-body">
+            <p class="card-eyebrow">Infrastructure</p>
+            <h3 class="card-title">Connected crossings</h3>
+            <p class="card-desc">Neutral asphalt grays and clean white markings keep buttons, rows, and forms sharp and readable.</p>
+            <div class="card-actions">
+              <a class="text-link" href="#directory">Inspect parcel</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 6. Split Feature (.split .split.flip) -->
+    <div class="section-band" id="split-craft">
+      <section class="section" aria-labelledby="split-heading">
+        <div class="split flip">
+          <div class="split-media">
+            <svg viewBox="0 0 460 300" width="100%" height="100%" aria-hidden="true">
+              <rect width="230" height="300" fill="#f6f0e2"/>
+              <rect x="230" width="230" height="300" fill="#15222d"/>
+              <circle cx="115" cy="92" r="32" fill="#569ec9" opacity="0.28"/>
+              <circle cx="345" cy="92" r="32" fill="#46537a" opacity="0.45"/>
+              <polygon points="230,164 358,224 230,282 102,224" fill="#6a8a3d"/>
+              <polygon points="230,126 280,148 280,196 230,218" fill="#dfbe91"/>
+              <polygon points="180,148 230,126 230,218 180,196" fill="#f2dfc0"/>
+              <polygon points="230,86 288,144 230,170" fill="#b8532a"/>
+              <polygon points="230,86 172,144 230,170" fill="#cf6a3d"/>
+            </svg>
+            <span class="media-label">Daylight cream &amp; twilight slate · data-sk-mode</span>
+          </div>
+
+          <div class="split-body">
+            <span class="eyebrow">Dual Palette Craft</span>
+            <h2 class="split-title" id="split-heading">Switch cleanly from sunlit cream to twilight navy</h2>
+            <p class="split-text">Miniature World starts in light mode and shifts seamlessly to the evening diorama palette using <code>data-sk-mode</code> on <code>&lt;html&gt;</code> without requiring a body marker or changing HTML classes.</p>
+            <div class="split-actions">
+              <button class="btn btn-primary" type="button" data-sk-mode-toggle aria-pressed="false">Use dark mode</button>
+              <a class="btn btn-ghost" href="#directory">View directory</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- 7. Tabs + 8. Listings -->
+    <section class="section" id="directory" aria-labelledby="directory-heading">
+      <header class="section-head">
+        <p class="eyebrow">Town directory</p>
+        <h2 class="section-title" id="directory-heading">Parcels, materials &amp; build notes</h2>
+      </header>
+
+      <div class="tabs">
+        <div class="tab-list" role="tablist" aria-label="Town directory panels">
+          <button class="tab" id="t-parcels" role="tab" aria-selected="true" aria-controls="p-parcels">Landmarks</button>
+          <button class="tab" id="t-palette" role="tab" aria-selected="false" aria-controls="p-palette">Color Palette</button>
+          <button class="tab" id="t-install" role="tab" aria-selected="false" aria-controls="p-install">Static Setup</button>
+        </div>
+
+        <div class="tab-panels">
+          <div class="tab-panel" id="p-parcels" role="tabpanel" aria-labelledby="t-parcels">
+            <div class="listing">
+              <div class="listing-row">
+                <span class="listing-mark">01</span>
+                <span class="listing-body">
+                  <strong class="listing-title">Clocktower Bell Chapel</strong>
+                  <small class="listing-sub">Warm cream stucco · terracotta steeple</small>
+                </span>
+              </div>
+              <div class="listing-row">
+                <span class="listing-mark">02</span>
+                <span class="listing-body">
+                  <strong class="listing-title">Oak Lane Corner Bakery</strong>
+                  <small class="listing-sub">Two-story townhouse · main intersection</small>
+                </span>
+              </div>
+              <div class="listing-row">
+                <span class="listing-mark">03</span>
+                <span class="listing-body">
+                  <strong class="listing-title">Canopy Meadow &amp; Pond</strong>
+                  <small class="listing-sub">Grass green turf · sky blue reflecting basin</small>
+                </span>
+              </div>
+              <div class="listing-row">
+                <span class="listing-mark">04</span>
+                <span class="listing-body">
+                  <strong class="listing-title">South Boulevard Crossing</strong>
+                  <small class="listing-sub">Asphalt lane · dashed markings &amp; tiny coupe</small>
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-panel" id="p-palette" role="tabpanel" aria-labelledby="t-palette" hidden>
+            <div class="listing">
+              <div class="listing-row">
+                <span class="listing-mark">SKY</span>
+                <span class="listing-body">
+                  <strong class="listing-title">Sky Blue &amp; Twilight Navy · #4e97c4 / #15222d</strong>
+                  <small class="listing-sub">Daylight sky gradients, focus outlines, pond water, and dark backdrop</small>
+                </span>
+              </div>
+              <div class="listing-row">
+                <span class="listing-mark">CLAY</span>
+                <span class="listing-body">
+                  <strong class="listing-title">Terracotta &amp; Warm Cream · #cc5e34 / #f6f0e2</strong>
+                  <small class="listing-sub">Gabled rooftops, accent tags, stucco walls, and primary display type</small>
+                </span>
+              </div>
+              <div class="listing-row">
+                <span class="listing-mark">TURF</span>
+                <span class="listing-body">
+                  <strong class="listing-title">Grass Green &amp; Slate Indigo · #638936 / #46537a</strong>
+                  <small class="listing-sub">Beveled lawn slabs, tree canopies, and primary action buttons</small>
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-panel" id="p-install" role="tabpanel" aria-labelledby="t-install" hidden>
+            <div class="listing">
+              <div class="listing-row">
+                <span class="listing-mark">CSS</span>
+                <span class="listing-body">
+                  <strong class="listing-title">/css/miniature-world.css</strong>
+                  <small class="listing-sub">Self-contained stylesheet loaded in &lt;head&gt; with zero build steps</small>
+                </span>
+              </div>
+              <div class="listing-row">
+                <span class="listing-mark">JS</span>
+                <span class="listing-body">
+                  <strong class="listing-title">/js/miniature-world.js</strong>
+                  <small class="listing-sub">Deferred script for mode toggle, mobile drawer, tabs, and counters</small>
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 14. Alerts, 15. Badges, 16. Logos & 17. Steps -->
+    <section class="section" id="components" aria-labelledby="components-heading">
+      <header class="section-head">
+        <p class="eyebrow">Notices &amp; workflow</p>
+        <h2 class="section-title" id="components-heading">Town bulletins, guilds &amp; setup steps</h2>
+        <div style="display:flex;gap:.55rem;flex-wrap:wrap;margin-top:.85rem;">
+          <span class="badge badge-soft">Static HTML</span>
+          <span class="badge badge-accent">Terracotta Accent</span>
+        </div>
+      </header>
+
+      <div class="alert-stack">
+        <div class="alert alert-info">
+          <span class="alert-icon" aria-hidden="true">i</span>
+          <div>
+            <strong class="alert-title">Info · Morning Ferry Schedule</strong>
+            <p class="alert-text">Harbor crossings depart every 20 minutes from Sky Pier beside Meadow Park.</p>
+          </div>
+        </div>
+        <div class="alert alert-success">
+          <span class="alert-icon" aria-hidden="true">✓</span>
+          <div>
+            <strong class="alert-title">Success · Parkland Reopened</strong>
+            <p class="alert-text">Freshly trimmed grass borders and stone walkways are ready for weekend visitors.</p>
+          </div>
+        </div>
+        <div class="alert alert-warning">
+          <span class="alert-icon" aria-hidden="true">!</span>
+          <div>
+            <strong class="alert-title">Notice · Road Repainting on Oak Lane</strong>
+            <p class="alert-text">Brief single-lane detours near the corner bakery between 08:00 and 10:00.</p>
+          </div>
+        </div>
+        <div class="alert alert-error">
+          <span class="alert-icon" aria-hidden="true">×</span>
+          <div>
+            <strong class="alert-title">Alert · Clocktower Chime Maintenance</strong>
+            <p class="alert-text">Hourly bells are paused while the terracotta spire housing is inspected.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="logos">
+        <p class="logos-label">Featured town guilds &amp; neighborhood workshops</p>
+        <div class="logos-row">
+          <span class="logo-item">Oak Lane Guild</span>
+          <span class="logo-item">Terracotta Press</span>
+          <span class="logo-item">Meadow Works</span>
+          <span class="logo-item">Skyline Studio</span>
+          <span class="logo-item">Township Hall</span>
+        </div>
+      </div>
+
+      <div class="steps-grid">
+        <div class="step">
+          <span class="step-num">01</span>
+          <h3 class="step-title">Unzip at root</h3>
+          <p class="step-text">Merge <code>css/</code>, <code>js/</code>, and <code>assets/</code> into your website root.</p>
+        </div>
+        <div class="step">
+          <span class="step-num">02</span>
+          <h3 class="step-title">Link CSS &amp; JS</h3>
+          <p class="step-text">Load <code>/css/miniature-world.css</code> and <code>/js/miniature-world.js</code>.</p>
+        </div>
+        <div class="step">
+          <span class="step-num">03</span>
+          <h3 class="step-title">Keep classes</h3>
+          <p class="step-text">Preserve shared SkinKit classes so pages switch themes cleanly.</p>
+        </div>
+        <div class="step">
+          <span class="step-num">04</span>
+          <h3 class="step-title">Publish static</h3>
+          <p class="step-text">Deploy anywhere with zero frameworks, bundlers, or build scripts.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. Pricing Plans -->
+    <section class="section" id="pricing" aria-labelledby="pricing-heading">
+      <header class="section-head">
+        <p class="eyebrow">Township editions</p>
+        <h2 class="section-title" id="pricing-heading">Simple three-tier pricing</h2>
+      </header>
+
+      <div class="pricing-grid">
+        <article class="plan">
+          <span class="badge badge-soft">Cottage</span>
+          <h3 class="plan-name">Personal Site</h3>
+          <p class="plan-desc">Warm styling for blogs, portfolios, and personal gardens.</p>
+          <p class="plan-price">$<strong>0</strong><span class="plan-period"> / personal</span></p>
+          <ul class="plan-features">
+            <li>Light &amp; dark mode palettes</li>
+            <li>Responsive drawer navigation</li>
+            <li>Vector favicon &amp; brand mark</li>
+          </ul>
+          <a class="btn btn-ghost plan-cta" href="#contact">Choose Cottage</a>
+        </article>
+
+        <article class="plan featured">
+          <span class="badge badge-accent">Recommended</span>
+          <h3 class="plan-name">Town Square</h3>
+          <p class="plan-desc">Complete SkinKit contract blocks for studios and product launches.</p>
+          <p class="plan-price">$<strong>24</strong><span class="plan-period"> / project</span></p>
+          <ul class="plan-features">
+            <li>All shared SkinKit components</li>
+            <li>Isometric SVG diorama scenes</li>
+            <li>Accessible tabs, forms &amp; FAQ</li>
+          </ul>
+          <a class="btn btn-primary plan-cta" href="#contact">Choose Town Square</a>
+        </article>
+
+        <article class="plan">
+          <span class="badge badge-soft">District</span>
+          <h3 class="plan-name">Multi-Site Guild</h3>
+          <p class="plan-desc">Deploy Miniature World across unlimited static properties.</p>
+          <p class="plan-price">$<strong>68</strong><span class="plan-period"> / unlimited</span></p>
+          <ul class="plan-features">
+            <li>Unlimited client domains</li>
+            <li>Zero-dependency static bundle</li>
+            <li>Drop-in SkinKit compatibility</li>
+          </ul>
+          <a class="btn btn-ghost plan-cta" href="#contact">Choose District</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- 12. Timeline -->
+    <section class="section" id="timeline" aria-labelledby="timeline-heading">
+      <header class="section-head">
+        <p class="eyebrow">Town chronicle</p>
+        <h2 class="section-title" id="timeline-heading">How the island grew</h2>
+      </header>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <span class="timeline-dot" aria-hidden="true"></span>
+          <div class="timeline-body">
+            <p class="timeline-date">Phase 01 · Foundation</p>
+            <h3 class="timeline-title">Landscaped turf slab &amp; roads</h3>
+            <p class="timeline-text">First came the beveled grass plateau, intersecting asphalt lanes, and sky-blue pond basin.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <span class="timeline-dot" aria-hidden="true"></span>
+          <div class="timeline-body">
+            <p class="timeline-date">Phase 02 · Architecture</p>
+            <h3 class="timeline-title">Terracotta roofs &amp; clocktower chapel</h3>
+            <p class="timeline-text">Warm cream townhouses, cottages, and the central steeple gave the skyline its unmistakable silhouette.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <span class="timeline-dot" aria-hidden="true"></span>
+          <div class="timeline-body">
+            <p class="timeline-date">Phase 03 · Twilight Mode</p>
+            <h3 class="timeline-title">Evening slate &amp; warm window glow</h3>
+            <p class="timeline-text">Added a paired dark palette on <code>data-sk-mode="dark"</code> so every surface shifts smoothly from daylight to dusk.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 18. Marquee -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span class="marquee-item">Miniature World</span>
+        <span class="marquee-item">Sky Blue · Terracotta · Grass Green</span>
+        <span class="marquee-item">Warm Cream Surfaces</span>
+        <span class="marquee-item">Isometric Townscapes</span>
+        <span class="marquee-item">Miniature World</span>
+        <span class="marquee-item">Sky Blue · Terracotta · Grass Green</span>
+        <span class="marquee-item">Warm Cream Surfaces</span>
+        <span class="marquee-item">Isometric Townscapes</span>
+      </div>
+    </div>
+
+    <!-- 9. Testimonial & 10. Form -->
+    <section class="section" id="contact" aria-labelledby="contact-heading">
+      <header class="section-head">
+        <p class="eyebrow">Town post office</p>
+        <h2 class="section-title" id="contact-heading">Notes and correspondence</h2>
+        <p class="section-intro">Pair quotes and forms cleanly inside any static landing page.</p>
+      </header>
+
+      <div class="tool-grid">
+        <article class="testimonial">
+          <svg class="ts-quote" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true">
+            <path fill="currentColor" d="M9.983 3v7.391c0 5.704-3.723 9.591-9.983 10.955V3h9.983zM14.988 3v14.391c0 4.422 2.955 7.655 7.155 8.7l.446-2.223c-3.819-1.39-6.25-5.106-6.25-9.268V3h2.649z"/>
+          </svg>
+          <div class="ts-body">
+            <p class="ts-text">“Miniature World feels like opening a handcrafted tabletop town. The warm cream typography, terracotta rooftops, and twilight slate mode give our site personality without a single build dependency.”</p>
+            <div class="ts-author">
+              <div class="avatar" aria-hidden="true">ML</div>
+              <div>
+                <div class="ts-name">Maya Lindqvist</div>
+                <div class="ts-role">Creative Director · Northlight Studio</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <form class="contact-card" novalidate>
+          <p class="eyebrow">Postcard dispatch</p>
+          <h3>Write to the town hall</h3>
+          <div class="field">
+            <label class="field-label" for="mw-name">Your name</label>
+            <input class="input" id="mw-name" type="text" placeholder="e.g. Arthur Pendelton" required>
+          </div>
+          <div class="field">
+            <label class="field-label" for="mw-email">Email address</label>
+            <input class="input" id="mw-email" type="email" placeholder="you@township.org" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label class="field-label" for="mw-district">Favorite parcel</label>
+            <select class="select" id="mw-district">
+              <option>Clocktower Bell Chapel</option>
+              <option>Oak Lane Corner Bakery</option>
+              <option>Canopy Meadow &amp; Pond</option>
+              <option>South Boulevard Crossing</option>
+            </select>
+          </div>
+          <div class="card-actions">
+            <button class="btn btn-primary" type="submit">Send Postcard</button>
+          </div>
+          <p class="form-note" role="status">Demo form — layout preview only.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- 13. FAQ Accordion -->
+    <section class="section" id="faq" aria-labelledby="faq-heading">
+      <header class="section-head">
+        <p class="eyebrow">Questions</p>
+        <h2 class="section-title" id="faq-heading">Frequently asked</h2>
+      </header>
+
+      <div class="faq">
+        <details class="faq-item" open>
+          <summary class="faq-q">Do I need a data-theme attribute on the body element?<span class="faq-icon" aria-hidden="true"></span></summary>
+          <div class="faq-a"><p>No. Linking <code>/css/miniature-world.css</code> activates the theme directly. Only light/dark mode uses <code>data-sk-mode</code> on <code>&lt;html&gt;</code>.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">Which mode does Miniature World start in?<span class="faq-icon" aria-hidden="true"></span></summary>
+          <div class="faq-a"><p>It starts in light mode (warm cream &amp; daylight sky) and persists user changes to local storage when the sample toggle is present.</p></div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">Can I switch SkinKit themes without changing my HTML classes?<span class="faq-icon" aria-hidden="true"></span></summary>
+          <div class="faq-a"><p>Yes. All shared classes—<code>.nav</code>, <code>.hero</code>, <code>.btn</code>, <code>.card</code>, <code>.testimonial</code>, <code>.field</code>, <code>.listing</code>, and <code>.footer</code>—preserve their standard SkinKit meanings.</p></div>
+        </details>
+      </div>
+    </section>
+
+    <!-- 19. CTA Pill -->
+    <section class="pill cta" aria-label="Theme quick-start summary">
+      <div class="cta-inner">
+        <div class="cta-text">
+          <h2 class="cta-title">Ready to build your miniature town.</h2>
+          <p class="cta-sub">Link <code>/css/miniature-world.css</code> and <code>/js/miniature-world.js</code> at your site root and reuse any section from <code>sample.html</code>.</p>
+        </div>
+        <a class="btn btn-primary btn-lg" href="#hero">Back to Top ↑</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- 20. Footer (.footer .footer-grid .footer-brand .footer-col .footer-bottom .footer-links) -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">Miniature World</div>
+        <p>Isometric townscapes in sky blue, terracotta, grass green, and warm cream. Built on the SkinKit universal HTML contract.</p>
+      </div>
+      <div class="footer-col">
+        <div class="footer-col-title">Sections</div>
+        <a href="#dioramas">Dioramas</a>
+        <a href="#split-craft">Craft</a>
+        <a href="#directory">Directory</a>
+        <a href="#pricing">Editions</a>
+      </div>
+      <div class="footer-col">
+        <div class="footer-col-title">SkinKit</div>
+        <a href="https://skinkit.hashi.ccwu.cc/catalogue/">Theme Catalogue</a>
+        <a href="https://skinkit.hashi.ccwu.cc/docs/">Theme Guide</a>
+        <a href="#faq">FAQ</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2026 Miniature World · Static SkinKit Theme</div>
+      <div class="footer-links">
+        <a href="#dioramas">Dioramas</a>
+        <a href="#directory">Directory</a>
+        <a href="#contact">Post Office</a>
+        <a href="#hero">Top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/miniature-world.js" defer></script>
+</body>
+</html>

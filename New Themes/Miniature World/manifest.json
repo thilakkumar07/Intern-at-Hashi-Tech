@@ -1,0 +1,15 @@
+{
+  "id": "miniature-world",
+  "name": "Miniature World",
+  "version": "1.0.0",
+  "files": [
+    "sample.html",
+    "README.md",
+    "AGENT.md",
+    "manifest.json",
+    "css/miniature-world.css",
+    "js/miniature-world.js",
+    "assets/favicon.svg",
+    "assets/brand-mark.svg"
+  ]
+}
